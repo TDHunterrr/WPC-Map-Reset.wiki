@@ -11,7 +11,7 @@ To get the wand, run:
 ```
 *Note: You must have OP permission or `wpc.use` permission.*
 
-You will receive a special Stick named **WPC Wand** in bold red lettering with custom internal metadata tags (`wpc_wand`).
+You will receive a special Stick named **WPC Wand** in bold red.
 
 ---
 
