@@ -7,18 +7,18 @@ This guide explains how to install WPC Map Reset on different server software an
 ## 🛠️ Server Installation
 
 ### 1. Paper / Purpur / Spigot / Bukkit / Folia
-1. Download `wpc_map_reset-paper-1.21.11-0.1.0+beta-1.jar`.
+1. Download `wpc_map_reset.jar`.
 2. Place the jar directly into your server's **`plugins/`** directory.
 3. Restart the server.
 
 > [!NOTE]
-> **Folia Compatibility:** WPC Map Reset is 100% Folia-compatible (`folia-supported: true`). Structure block placement tasks are automatically mapped to regional chunk schedulers, preventing thread access violations.
+> **Folia Compatibility:** WPC Map Reset is 100% Folia-compatible. Structure block placement tasks are automatically mapped to regional chunk schedulers, preventing thread access violations.
 
 ---
 
 ### 2. Fabric Dedicated Server
 1. Ensure your server has **Fabric Loader** and **Fabric API** installed.
-2. Download `wpc_map_reset-fabric-1.21.11-0.1.0+beta-1.jar` (or the universal jar).
+2. Download `wpc_map_reset-fabric.jar` (or the universal jar).
 3. Place the jar into your server's **`mods/`** directory.
 4. Restart the server.
 
@@ -26,7 +26,7 @@ This guide explains how to install WPC Map Reset on different server software an
 
 ### 3. NeoForge Dedicated Server
 1. Ensure your server is running **NeoForge 21.x+**.
-2. Download `wpc_map_reset-neoforge-1.21.11-0.1.0+beta-1.jar` (or the universal jar).
+2. Download `wpc_map_reset-neoforge.jar` (or the universal jar).
 3. Place the jar into your server's **`mods/`** directory.
 4. Restart the server.
 
