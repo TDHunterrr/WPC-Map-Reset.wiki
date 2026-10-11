@@ -4,7 +4,7 @@ The **WPC Wand** is the primary tool used to define a 3D rectangular cuboid area
 
 ---
 
-## 🪄 Obtaining the Wand
+## 🪓 Obtaining the Wand
 To get the wand, run:
 ```text
 /wpc
