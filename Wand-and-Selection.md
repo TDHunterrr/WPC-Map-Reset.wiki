@@ -24,7 +24,6 @@ Hold the WPC Wand in your main hand and interact with blocks in the world:
 | **Set Position 1** | **Left-Click** a block | Marks the first corner of your selection box (`pos1`). |
 | **Set Position 2** | **Right-Click** a block | Marks the opposite corner of your selection box (`pos2`). |
 
-* **Cooldown Protection:** A built-in 200ms debounce prevents accidental double-clicking.
 * **Block Protection:** Left-clicking with the wand will NOT break blocks, and right-clicking will NOT open containers or interact with blocks.
 
 ---
